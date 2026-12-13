@@ -179,4 +179,16 @@ export const hymnsData: Hymn[] = [
   ],
   audioUrl: getAssetUrl('audio/11.mp3'),
 },
+  {
+    id: 12,
+    title: "Regocijaos Cristianos",
+    verses: [
+      "\n 1. Regocijaos, cristianos, no más pena ni temor;\ncumpliendo su promesa, Dios envió al Salvador\npara librarnos de Satán y de la perdición.\n",
+      "*Coro*\nProclamad nuevas de paz y perdón,\npaz y perdón;\nproclamad nuevas de paz y perdón.\n",
+      "\n 2. De Dios el Padre celestial, un ángel descendió\ny a los pastores anunció la excelsa bendición:\n«Hoy ha nacido Emanuel, Jesús nuestro Señor».\n",
+      "\n 3. En una aldea de Belén, el Rey de Paz nació,\nel Hijo de David que Israel tanto esperó.\n¡La luz venció la oscuridad! El Cristo apareció.\n",
+      "\n 4. Como un Cordero apareció el León de Judá;\nsufrió el tormento de la cruz, murió en nuestro lugar.\nNuestros pecados Él pagó, su sangre al derramar.\n",
+      "\n 5. Si a nuestros corazones ha venido el Salvador,\nla paz del Evangelio proclamemos con amor,\nporque Él regresará y con justicia reinará.\n"
+    ],
+  },
 ];
